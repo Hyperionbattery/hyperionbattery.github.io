@@ -220,7 +220,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const cursor = story.querySelector(".cursor");
 
     // Illustrative model: 10 carts, each charger draws 1 unit, service limit 6 units
-    const HOURS = 13, DT = 0.05, SAMPLES = Math.round(HOURS / DT);
+    const LEAD = 2, HOURS = 13, DT = 0.05, SAMPLES = Math.round(HOURS / DT);
     const LIMIT = 6, CAP = 5, RATE = 0.2;
     const START = [0.2, 0.3, 0.15, 0.25, 0.35, 0.2, 0.1, 0.3, 0.22, 0.18];
 
@@ -242,12 +242,13 @@ document.addEventListener("DOMContentLoaded", function () {
     const unmanaged = simulate(START.length);
     const managed = simulate(CAP);
 
-    const xAt = (k) => 70 + (k * DT) * (610 / HOURS);
+    // The chart starts at 4 pm (LEAD hours before the 6 pm plug-in) and ends at 7 am
+    const xAt = (k) => 70 + (LEAD + k * DT) * (610 / (LEAD + HOURS));
     const yAt = (load) => 500 - load * 16;
     function paths(sim, k) {
-        if (k <= 0) return ["", ""];
-        let d = "M70 " + yAt(sim.load[0]);
-        for (let j = 1; j <= k; j++) d += " L" + xAt(j).toFixed(1) + " " + yAt(sim.load[j]);
+        if (k < 0) return ["", ""];
+        let d = "M70 500 L" + xAt(0).toFixed(1) + " 500";
+        for (let j = 0; j <= k; j++) d += " L" + xAt(j).toFixed(1) + " " + yAt(sim.load[j]);
         return [d, d + " L" + xAt(k).toFixed(1) + " 500 L70 500 Z"];
     }
     function draw(line, area, sim, k) {
@@ -304,13 +305,21 @@ document.addEventListener("DOMContentLoaded", function () {
             fills[i].setAttribute("width", (24 * soc).toFixed(2));
         });
 
-        draw(uLine, uArea, unmanaged, step === 1 ? k : step >= 2 ? SAMPLES : 0);
-        draw(mLine, mArea, managed, step === 2 ? k : step >= 3 ? SAMPLES : 0);
-        cursor.style.opacity = step === 1 || step === 2 ? 1 : 0;
-        cursor.setAttribute("x1", xAt(k));
-        cursor.setAttribute("x2", xAt(k));
+        // Before 6 pm the barn is idle: a flat line runs from 4 pm toward plug-in
+        const lead = step === 0 ? clamp(p * 1.6) * LEAD : LEAD;
+        const cursorX = step === 0 ? 70 + lead * (610 / (LEAD + HOURS)) : xAt(k);
+        if (step === 0) {
+            uLine.setAttribute("d", lead > 0 ? "M70 500 L" + cursorX.toFixed(1) + " 500" : "");
+            uArea.setAttribute("d", "");
+        } else {
+            draw(uLine, uArea, unmanaged, step === 1 ? k : SAMPLES);
+        }
+        draw(mLine, mArea, managed, step === 2 ? k : step >= 3 ? SAMPLES : -1);
+        cursor.style.opacity = step <= 2 ? 1 : 0;
+        cursor.setAttribute("x1", cursorX);
+        cursor.setAttribute("x2", cursorX);
 
-        clock.textContent = step === 4 ? "Next" : formatClock(k * DT);
+        clock.textContent = step === 4 ? "Next" : formatClock(step === 0 ? lead - LEAD : k * DT);
         if (step === 0) setStatus("Fleet heading in", "");
         else if (step === 1) {
             const peaked = unmanaged.load.slice(0, k + 1).some((l) => l > LIMIT);
