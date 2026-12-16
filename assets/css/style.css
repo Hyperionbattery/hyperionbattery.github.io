@@ -238,9 +238,9 @@ body.home .navbar:not(.scrolled) { background: transparent; border-color: transp
     justify-content: center;
     align-self: start;
 }
-.story-steps { grid-column: 1; grid-row: 1; padding: 30vh 0 40vh; }
+.story-steps { grid-column: 1; grid-row: 1; padding: 20vh 0 30vh; }
 .story-step {
-    min-height: 85vh;
+    min-height: 55vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -645,8 +645,8 @@ body.home .navbar:not(.scrolled) { background: transparent; border-color: transp
     .hud-clock { font-size: 1.05rem; }
     .hud-legend { display: none; }
     .scene-note { margin-top: 0.3rem; font-size: 0.7rem; }
-    .story-steps { padding: 4vh 1.25rem 30vh; position: relative; z-index: 1; }
-    .story-step { min-height: 70vh; justify-content: flex-start; padding-top: 6vh; opacity: 0.25; }
+    .story-steps { padding: 4vh 1.25rem 20vh; position: relative; z-index: 1; }
+    .story-step { min-height: 50vh; justify-content: flex-start; padding-top: 4vh; opacity: 0.25; }
     .story-step p { font-size: 1rem; }
 }
 
