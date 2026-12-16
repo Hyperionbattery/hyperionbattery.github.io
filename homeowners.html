@@ -1,0 +1,146 @@
+---
+layout: default
+title: For Homeowners
+permalink: /homeowners/
+body_class: home homeowners
+description: Hyperion is working on a way for the battery in your golf cart to back up your home during an outage. Join the early access list.
+---
+
+    <section id="Home" class="hero">
+        <picture class="hero-bg">
+            <source type="image/webp" srcset="{{ '/assets/img/home-garage-dusk-900.webp' | relative_url }} 900w, {{ '/assets/img/home-garage-dusk-1536.webp' | relative_url }} 1536w" sizes="100vw">
+            <img src="{{ '/assets/img/home-garage-dusk-1536.jpg' | relative_url }}" srcset="{{ '/assets/img/home-garage-dusk-900.jpg' | relative_url }} 900w, {{ '/assets/img/home-garage-dusk-1536.jpg' | relative_url }} 1536w" sizes="100vw" alt="A house at dusk with its lights on and a golf cart plugged in inside the open garage, while the neighbors' houses are dark" fetchpriority="high">
+        </picture>
+        <div class="hero-inner">
+            <p class="eyebrow">For homeowners <span class="badge badge-dark">In development</span></p>
+            <h1>Keep the lights on with your golf cart</h1>
+            <p class="lede">Your golf cart has a big battery that sits parked most of the day. We're working on a way to use it to run your home's essentials when the power goes out.</p>
+            <div class="hero-actions">
+                <a href="#EarlyAccess" class="cta-button">Join the early access list</a>
+                <a href="{{ '/' | relative_url }}" class="text-link">Run a golf course? See fleet charging</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="HowItWorks" class="band band-light">
+        <div class="container">
+            <p class="eyebrow">How it would work</p>
+            <h2 class="section-title">The cart you already own, doing a second job</h2>
+            <div class="steps">
+                <div class="step reveal">
+                    <span class="step-num">1</span>
+                    <h3>Park and plug in</h3>
+                    <p>Charge the cart in your garage like you do now. Nothing changes day to day.</p>
+                </div>
+                <div class="step reveal">
+                    <span class="step-num">2</span>
+                    <h3>The power goes out</h3>
+                    <p>Your home switches over to the cart's battery instead of going dark.</p>
+                </div>
+                <div class="step reveal">
+                    <span class="step-num">3</span>
+                    <h3>The essentials keep running</h3>
+                    <p>Lights, the fridge, Wi-Fi and a few outlets stay on until the grid is back or the battery runs low.</p>
+                </div>
+            </div>
+            <p class="steps-note muted">We're still building this. What it can power will depend on your cart and your home's wiring.</p>
+        </div>
+    </section>
+
+    <section id="About" class="band band-tint">
+        <div class="container split split-center">
+            <div class="split-text">
+                <p class="eyebrow">Where this started</p>
+                <h2 class="section-title">One battery for the house and everything you drive</h2>
+                <p class="muted">Hyperion started with a question: what are your golf cart, mower and e-bike batteries doing when you aren't using them? Mostly nothing.</p>
+                <p class="muted">So we built a prototype with swappable packs that move between a wall rack, a golf cart and an e-bike, and recharge from solar. That work now feeds two things: managed charging for <a href="{{ '/' | relative_url }}" class="text-link">golf course fleets</a>, and home backup for cart owners.</p>
+            </div>
+            <div class="video-container">
+                <video id="scrollVideo" muted loop playsinline preload="auto">
+                    <source src="{{ '/Hyperion Animation.mp4' | relative_url }}" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <section id="Demo" class="band band-light">
+        <div class="container split split-center">
+            <div class="split-text">
+                <p class="eyebrow">The prototype</p>
+                <h2 class="section-title">See it working</h2>
+                <p class="muted">A short video of the prototype swapping batteries between the shed, the e-bike and the golf cart.</p>
+            </div>
+            <div class="iframe-container">
+                <iframe
+                        src="https://www.youtube.com/embed/A2FkaSyfDF8"
+                        title="Hyperion Introduction and Prototype Battery Swapping Demo"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"
+                        loading="lazy"
+                        allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="Gallery" class="band band-tint">
+        <div class="container split split-center split-reverse">
+            <div class="split-text">
+                <p class="eyebrow">Inside the prototype</p>
+                <h2 class="section-title">Built from <span class="nowrap">off-the-shelf</span> parts</h2>
+                <p class="muted">Four packs made from e-bike batteries slide in and out of a rack. They power a shed, an e-bike and a golf cart, and recharge from solar panels on the roof.</p>
+                <p class="muted">Please don't try this at home. It looks simple, but it takes a custom energy management system to keep the packs from discharging into each other and overheating.</p>
+            </div>
+            <div class="gallery">
+                <div class="gallery-wrapper">
+                    <button class="prev" aria-label="Previous photo">&#10094;</button>
+                    <div class="gallery-slides">
+                        <div class="gallery-item active">
+                            <img src="{{ '/prototype_topview.JPG' | relative_url }}" class="gallery-slide" alt="Hyperion's battery swapping prototype including a view of the solar panels on the shed roof" loading="lazy">
+                            <p class="gallery-caption">The prototype, with solar panels on the shed roof</p>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="{{ '/Battery_insertion.png' | relative_url }}" class="gallery-slide" alt="A battery pack being inserted into the Hyperion swapping rack" loading="lazy">
+                            <p class="gallery-caption">A pack going into the swapping rack</p>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="{{ '/bike insertion.png' | relative_url }}" class="gallery-slide" alt="Hyperion's battery swapping into an ebike" loading="lazy">
+                            <p class="gallery-caption">The same pack in an e-bike</p>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="{{ '/batteries in golf cart.png' | relative_url }}" class="gallery-slide" alt="Prototype batteries mounted in a golf cart under the seat" loading="lazy">
+                            <p class="gallery-caption">Packs mounted under a golf cart seat</p>
+                        </div>
+                    </div>
+                    <button class="next" aria-label="Next photo">&#10095;</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="EarlyAccess" class="band band-dark">
+        <picture class="band-bg" aria-hidden="true">
+            <source type="image/webp" srcset="{{ '/assets/img/home-garage-dusk-900.webp' | relative_url }} 900w, {{ '/assets/img/home-garage-dusk-1536.webp' | relative_url }} 1536w" sizes="100vw">
+            <img src="{{ '/assets/img/home-garage-dusk-1536.jpg' | relative_url }}" alt="" loading="lazy">
+        </picture>
+        <div class="container split split-center">
+            <div class="split-text">
+                <p class="eyebrow">Early access</p>
+                <h2 class="section-title">Want to try it first?</h2>
+                <p class="muted">Home backup is still early. Leave your email and we'll get in touch when we're ready for early testers. If you tell us what cart you have, it helps us plan.</p>
+            </div>
+            <div class="form-container">
+                <form action="https://formspree.io/f/xlddgwrd" method="POST" class="lead-form card-form" data-lead-form="homeowner">
+                    <h3>Join the early access list</h3>
+                    <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off">
+                    <input type="hidden" name="_subject" value="Homeowner early access signup">
+                    <input type="hidden" name="interest" value="Homeowner early access">
+                    <label>Email<input type="email" name="email" required></label>
+                    <label>Golf cart make and model (optional)<input type="text" name="cart"></label>
+                    <button type="submit" class="submit-btn">Join the list</button>
+                    <p class="form-note">We'll only use your email to send you news about Hyperion. See our <a href="javascript:void(0);" class="privacy-link">Privacy Policy</a>.</p>
+                </form>
+            </div>
+        </div>
+    </section>

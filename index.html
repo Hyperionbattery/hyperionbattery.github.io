@@ -1,226 +1,326 @@
 ---
 layout: default
 title: Home
+body_class: home
+description: Managed charging for golf course cart fleets. Add carts and chargers without waiting on an electrical service upgrade.
 ---
 
-    <!-- Navigation Bar -->
-    <div class="navbar">
-        <div class="logo">
-            <a href="#Home"><img src="Hyperionlogo blue background.png" alt="Hyperion's Logo"></a> <!-- Display logo file in nav bar -->
-       
-        </div>
-        <div class="hamburger" onclick="toggleMenu()">
-            <div></div>
-            <div></div>
-            <div></div>
-        </div>
-        <div class="nav-links">
-            <a href="#Home" onclick="closeMenu()">Home</a>
-            <a href="#About" onclick="closeMenu()">About</a>
-            <a href="#Demo" onclick="closeMenu()">Demo</a>
-            <a href="#Gallery" onclick="closeMenu()">Gallery</a>
-            <a href="#Benefits" onclick="closeMenu()">Benefits</a>
-            <a href="#Team" onclick="closeMenu()">Team</a>
-            <a href="#Mailing List" onclick="closeMenu()">Mailing List</a>
-            <a href="#Blog" onclick="closemenu()">Blog</a>
-        </div>
-    </div>
-
-    <!-- Page Sections -->
-    <div id="Home" class="section">
-        <div class="text">
-            <h1>Swappable batteries to power your home and equipment</h1>
-            <br>
-            <br>
-            <p>Scroll to learn more or <a href="#Mailing List" class="cta-button">Join Our Mailing List</a></p>
-                
-        </div>
-        <div class="image"><img src="House with golf cart.jpg" alt="A house with solar panels, a battery energy storage system, and an electric golf cart in the garage"></div>
-    </div>
-    
-    <div id="About" class="section video-section">
-        <div class="text"> 
-            <h2>You can now power your home and equipment with the same battery packs.</h2>
-            <p><br></p>
-            <p>Hyperion is creating battery packs that can be used to backup your home or building and also power your electric equipment such as golf carts, lawn equipment, bikes, scooters, and much more. 
-            The packs will be swappable between all supported equipment and charge in a wall-mounted rack in your home or business.
-            It will be the most flexible and modular BESS available.</p>
-            <p><br></p>
-            <p>You can save money on your electricity bills, forget about grid outages, and achieve energy independence.
-            Battery swapping eliminates charging downtime and uses DC solar power more efficiently. 
-            You can also buy fewer batteries since you won't need to buy discrete batteries for your home and all your equipment.</p> 
-        </div>
-            
-        <!--<div class="model-container">
-                <model-viewer 
-                    src="BatteryModuleforwebsite2.gltf" 
-                    alt="3D battery model"
-                    auto-rotate 
-                    camera-controls 
-                    ar
-                    shadow-intensity="1">
-                </model-viewer>
-            </div> -->
-            <!--<div class="image"><img src="Battery Module.PNG" alt="Hyperion's universal battery pack"></div>-->
-        <div class="video-container">    
-            <video
-                id="scrollVideo"
-                muted
-                loop
-                playsinline
-                preload="auto"
-                >
-                <source src="{{ 'Hyperion Animation.mp4' | relative_url }}" type="video/mp4">
-                Your browser does not support the video tag.
-              </video>
-        </div>
-    </div>
-
-    <div id="Demo" class="section video-section">
-        <div class="text">
-            <h2>Watch Our Prototype Demo</h2>
-            <p>See our prototype in action in this quick demo video.</p>
-        </div>
-        <div class="iframe-container">
-            <iframe  
-                    src="https://www.youtube.com/embed/A2FkaSyfDF8" 
-                    title="Hyperion Introduction and Prototype Battery Swapping Demo" 
-                    frameborder="0" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" 
-                    allowfullscreen>
-            </iframe>
-        </div>
-    </div>
-
-    
-    <div id="Gallery" class="section">
-        <div class="text">
-            <h2>Prototype Gallery</h2>
-            <br>
-            <p>We have built a prototype from off-the-shelf bike batteries and other hardware to demonstrate the concept of swapping batteries from powering a shed, to an ebike, to a golf cart, and recharging with solar panels.
-                The prototype uses 4 battery packs which slide in and out of the rack horizontally.
-                <br>
-                <br>
-                Do not try this at home. It looks simple, but requires a custom energy management system to prevent the batteries from discharging into each other and causing rapid overheating.
-            </p>
-        </div>
-            <div class="gallery">
-                <div class="gallery-wrapper">
-                    <button class="prev">&#10094;</button>
-                    <div class="gallery-slides">
-                        <div class="gallery-item active">
-                            <img src="prototype_topview.JPG" class="gallery-slide" alt="Hyperion's battery swapping prototype including a view of the solar panels on the shed roof">
-                            <p class="gallery-caption">Hyperion's battery swapping prototype with a view of the solar panels on the shed roof</p>
-                        </div>
-                        <div class="gallery-item">
-                            <img src="Battery_insertion.png" class="gallery-slide" alt="A battery pack being inserted into the Hyperion swapping rack">
-                            <p class="gallery-caption">A battery pack being inserted into the Hyperion swapping rack</p>
-                        </div>
-                        <div class="gallery-item">
-                            <img src="bike insertion.png" class="gallery-slide active" alt="Hyperion's battery swapping into an ebike">
-                            <p class="gallery-caption">Hyperion's battery pack swapping into an ebike</p>
-                        </div>
-                        <div class="gallery-item">
-                            <img src="batteries in golf cart.png" class="gallery-slide" alt="Prototype batteries mounted in a golf cart under the seat">
-                            <p class="gallery-caption">Prototype batteries mounted in a golf cart under the seat</p>
-                        </div>
-                    </div>
-                    <button class="next">&#10095;</button>
-                </div>  
-            </div>
-    </div>    
-    
-    
-    <div id="Benefits" class="section">
-        <div class="text">
-            <h2>What is your lawnmower battery doing when you aren't mowing your lawn? </h2>
-            <p></p>
-            <h2>Nothing... put it to work.</h2>
-            <br>
-            <ul>
-                <li>Power your house, transportation, and tools with the same batteries</li>
-                <li>Gain independence from the grid and never worry about outages again</li>
-                <li>Save money on your electricity bill</li>
-                <li>Swap packs in seconds, don't wait for recharging</li>
-                <li>Use Hyperion batteries to power tools you already own from other brands</li>
-                <li>Buy your tools without their own batteries and save</li>
-                <li>Use your solar power more efficiently</li>
-            </ul>
-        </div>
-        <div class="image"><img src="Home swapping station_perspective_transparent.png" alt="Hyperion's home charging rack and swapping system"></div>
-    </div>
-
-
-    <div id="Team" class="section">
-        <div class="text">
-            <h2>Meet the Founder</h2>
-            <p><br>
-            CEO Matt’s career aspiration is to make as much impact on the climate crisis and energy transition as possible. He has an MS and PhD in sustainable engineering, with a concentration in energy systems. 
-            He is confident battery storage will unlock the true potentail of renewable energy.</p></div>
-            <!--<p><br>
-            CTO Cel is a homeowner with 2 EVs and a full workshop of electric carpentry and lawncare tools. He has been waiting for this solution, but he's done waiting, it's time to build it.
-            He holds an MS in electrical engineering and has battery expertise from his previous job performing battery failure analysis.</p></div>-->
-        <div class="image"><img src="Matt Headshot.jpg" alt="Image of the Hyperion cofounder, Matt Ashcroft">
-            <p>Matt Ashcroft, CEO</p>
-        </div>
-    </div>
-
-    <div id="Mailing List" class="section">
-        <div class="text">
-            <h2>Mailing List</h2>
-            <br>
-            <p>Interested in our vision for the future of energy storage? Join our mailing list to stay up to date on Hyperion's development.</p>
-        </div>
-        <!--<div class="image"><img src="image5.jpg" alt="Image 5"></div>-->
-
-        <div class="email-input-container">
-            <!-- <input type="email" class="email-input" placeholder="Enter your email" required>
-            <button class="submit-btn">Subscribe</button>
-            -->
-            <form action="https://formspree.io/f/xlddgwrd" method="POST">
-                <!-- Honeypot for spam prevention -->
-                <input type="text" name="_honeypot" style="display:none">
-        
-                <!-- Email input -->
-                <input type="email" name="email" class="email-input" placeholder="Enter your email" required>
-        
-                <!-- Submit button -->
-                <button type="submit" class="submit-btn">Subscribe</button>
-                <footer>
-                        By subscribing, you agree to our
-                        <a href="javascript:void(0);" id="privacyPolicyLink" style="color: #f7c600; text-decoration: underline;">Privacy Policy</a>.
-                </footer>
+    <!-- Hero -->
+    <section id="Home" class="hero">
+        <picture class="hero-bg">
+            <source type="image/webp" srcset="{{ '/assets/img/hero-cart-barn-900.webp' | relative_url }} 900w, {{ '/assets/img/hero-cart-barn-1536.webp' | relative_url }} 1536w" sizes="100vw">
+            <img src="{{ '/assets/img/hero-cart-barn-1536.jpg' | relative_url }}" srcset="{{ '/assets/img/hero-cart-barn-900.jpg' | relative_url }} 900w, {{ '/assets/img/hero-cart-barn-1536.jpg' | relative_url }} 1536w" sizes="100vw" alt="A golf course cart barn at dusk with a row of electric carts plugged in to charge, next to the clubhouse and a putting green" fetchpriority="high">
+        </picture>
+        <div class="hero-inner">
+            <p class="eyebrow">Managed charging for golf course fleets</p>
+            <h1>Electrify your cart fleet without waiting on a service upgrade</h1>
+            <p class="lede">Hyperion schedules your whole fleet's charging to fit inside the electrical capacity you already have. Adding carts, switching to lithium, or putting in new chargers doesn't have to mean a new panel, a new transformer, and months of waiting on the utility.</p>
+            <form action="https://formspree.io/f/xlddgwrd" method="POST" class="lead-form quick-form" data-lead-form="hero">
+                <p class="quick-form-title">Find out how many more carts your service can handle. Free.</p>
+                <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off">
+                <input type="hidden" name="_subject" value="Fleet assessment request (quick form)">
+                <input type="hidden" name="interest" value="Fleet assessment - hero form">
+                <div class="quick-fields">
+                    <label class="sr-only" for="heroEmail">Email</label>
+                    <input id="heroEmail" type="email" name="email" placeholder="Work email" required>
+                    <label class="sr-only" for="heroCourse">Course name</label>
+                    <input id="heroCourse" type="text" name="organization" placeholder="Course name">
+                    <label class="sr-only" for="heroCarts">Number of carts</label>
+                    <input id="heroCarts" type="number" name="fleet_size" min="0" placeholder="# of carts">
+                    <button type="submit" class="submit-btn">Get my free assessment</button>
+                </div>
+                <p class="form-note">Free bill review and two weeks of free metering. No changes to your carts or chargers.</p>
             </form>
-       </div>
-    </div>
-
-    <section id="Blog" class="section">
-      <div class="text">    
-          <h2>Blog</h2>
-        <div class="posts">
-          {% for post in site.posts limit:3 %}
-            <article class="post">
-              <h3><a href="{{ post.url }}">{{ post.title }}</a></h3>
-              <p class="date">{{ post.date | date: "%B %d, %Y" }}</p>
-              <p>{{ post.excerpt }}</p>
-              <a class="read-more" href="{{ post.url }}">Read more →</a>
-            </article>
-          {% endfor %}
         </div>
-      </div>
+        <a href="#Story" class="scroll-cue" aria-label="Scroll to see how it works"><span>See how it works</span><i aria-hidden="true"></i></a>
     </section>
 
-</div>
+    <!-- Scrollytelling: one night in the cart barn -->
+    <section id="Story" class="story" aria-label="One night in the cart barn">
+        <div class="story-graphic" aria-hidden="true">
+            <figure class="scene-card">
+                <svg class="scene" viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="sceneSky" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0" stop-color="#0b1d33"/>
+                            <stop offset="1" stop-color="#16314f"/>
+                        </linearGradient>
+                        <linearGradient id="barnLight" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0" stop-color="#2a3f57"/>
+                            <stop offset="1" stop-color="#3a4e63"/>
+                        </linearGradient>
+                    </defs>
+                    <rect x="0" y="0" width="720" height="270" fill="url(#sceneSky)"/>
+                    <circle class="moon" cx="640" cy="44" r="14"/>
+                    <!-- ground -->
+                    <rect x="0" y="246" width="720" height="24" class="grass"/>
+                    <!-- barn -->
+                    <rect x="30" y="92" width="522" height="156" fill="url(#barnLight)"/>
+                    <polygon points="14,98 291,34 568,98" class="roof"/>
+                    <rect x="14" y="94" width="554" height="8" class="fascia"/>
+                    <rect x="30" y="242" width="522" height="6" class="slab"/>
+                    {% for i in (0..9) %}{% assign x = i | times: 51 | plus: 40 %}
+                    <g class="bay" data-bay="{{ i }}">
+                        <rect class="charger" x="{{ x | plus: 14 }}" y="112" width="14" height="22" rx="2"/>
+                        <circle class="led" cx="{{ x | plus: 21 }}" cy="120" r="2.6"/>
+                        <path class="cable" d="M{{ x | plus: 21 }} 134 C{{ x | plus: 21 }} 175 {{ x | plus: 36 }} 185 {{ x | plus: 37 }} 222"/>
+                        <g class="batt" transform="translate({{ x | plus: 7 }} 148)">
+                            <rect class="batt-shell" x="0" y="0" width="28" height="11" rx="2.5"/>
+                            <rect class="batt-nub" x="28" y="3.5" width="2.5" height="4" rx="1"/>
+                            <rect class="batt-fill" x="2" y="2" width="24" height="7" rx="1.2"/>
+                        </g>
+                        <g class="cart" transform="translate({{ x | plus: 1 }} 206)">
+                            <g class="cart-move">
+                                <rect class="cart-roof" x="5" y="0" width="32" height="3.5" rx="1.5"/>
+                                <path class="cart-post" d="M9 3 V19 M33 3 V16"/>
+                                <path class="cart-body" d="M2 31 L4 19 L20 19 L24 25 L40 25 L40 31 Z"/>
+                                <rect class="cart-seat" x="8" y="15" width="11" height="5" rx="1.5"/>
+                                <circle class="wheel" cx="10" cy="33" r="4.2"/>
+                                <circle class="wheel" cx="32" cy="33" r="4.2"/>
+                            </g>
+                        </g>
+                    </g>{% endfor %}
+                    <!-- power line to clubhouse (V2G) -->
+                    <path class="v2g-line" d="M552 200 H600"/>
+                    <!-- clubhouse -->
+                    <g class="clubhouse">
+                        <rect x="598" y="150" width="104" height="96" class="club-wall"/>
+                        <polygon points="588,154 650,112 712,154" class="roof"/>
+                        <rect class="club-win" x="610" y="168" width="18" height="16" rx="1"/>
+                        <rect class="club-win" x="641" y="168" width="18" height="16" rx="1"/>
+                        <rect class="club-win" x="672" y="168" width="18" height="16" rx="1"/>
+                        <rect class="club-win" x="610" y="200" width="18" height="16" rx="1"/>
+                        <rect class="club-door" x="640" y="208" width="20" height="38" rx="1"/>
+                        <rect class="club-win" x="672" y="200" width="18" height="16" rx="1"/>
+                        <text x="650" y="140" text-anchor="middle" class="scene-label">Clubhouse</text>
+                    </g>
+                    <text x="291" y="84" text-anchor="middle" class="scene-label">Cart barn</text>
 
-<!-- Modal Structure -->
-<div id="privacyModal" class="modal">
-    <div class="modal-content">
-        <span class="close-btn">&times;</span>
-        <h2>Privacy Policy</h2>
-        <p>Your privacy is important to us. We will only use your email to send you news about Hyperion and will not share your email with third parties.</p>
-    </div>
-</div>
-   
+                    <!-- chart -->
+                    <g class="chart">
+                        <rect x="14" y="284" width="692" height="262" rx="14" class="chart-bg"/>
+                        <text x="34" y="314" class="chart-title">Whole-course electric load</text>
+                        <rect class="price-band" x="70" y="324" width="203" height="176"/>
+                        <text x="78" y="338" class="price-label">Peak price hours (example)</text>
+                        <line x1="70" y1="500" x2="680" y2="500" class="chart-axis"/>
+                        <path class="unmanaged-area" d=""/>
+                        <path class="managed-area" d=""/>
+                        <path class="base-area" d=""/>
+                        <path class="unmanaged-line" d=""/>
+                        <path class="managed-line" d=""/>
+                        <path class="v2g-chart-line" d=""/>
+                        <line x1="70" y1="434" x2="680" y2="434" class="chart-limit"/>
+                        <text x="676" y="426" text-anchor="end" class="chart-limit-label">Usual course peak</text>
+                        <line class="cursor" x1="70" y1="324" x2="70" y2="500"/>
+                        <text x="70" y="524" text-anchor="start" class="chart-tick">4 pm</text>
+                        <text x="151" y="524" text-anchor="middle" class="chart-tick">6 pm</text>
+                        <text x="273" y="524" text-anchor="middle" class="chart-tick">9 pm</text>
+                        <text x="395" y="524" text-anchor="middle" class="chart-tick">Midnight</text>
+                        <text x="680" y="524" text-anchor="end" class="chart-tick">7 am, first tee</text>
+                    </g>
+                </svg>
+                <figcaption class="scene-hud">
+                    <span class="hud-clock">6:00 PM</span>
+                    <span class="hud-status">Fleet heading in</span>
+                    <span class="hud-legend"><i class="key key-base"></i>Clubhouse <i class="key key-unmanaged"></i>All at once <i class="key key-managed"></i>With Hyperion</span>
+                </figcaption>
+            </figure>
+            <p class="scene-note">Illustration only, not measured data.</p>
+        </div>
 
+        <div class="story-steps">
+            <div class="story-step" data-step="0">
+                <p class="step-kicker">4 to 6 pm</p>
+                <h2>Carts come back during peak prices</h2>
+                <p>Carts return to the barn in the late afternoon, most of them low on charge. The clubhouse is still busy, and on many time-of-use rates this is when power costs the most.</p>
+            </div>
+            <div class="story-step" data-step="1">
+                <p class="step-kicker">The problem</p>
+                <h2>Plugging in every cart causes a demand spike</h2>
+                <p>When every charger starts at once, the course hits a new peak. Your utility can bill you for that peak all month, and your electrical service has to be big enough to carry it.</p>
+                <p>More carts or new lithium chargers make the spike bigger. Eventually you need an electrical upgrade, which can take months.</p>
+            </div>
+            <div class="story-step" data-step="2">
+                <p class="step-kicker">Managed charging</p>
+                <h2>Hyperion waits for cheaper power</h2>
+                <p>The carts are parked until morning, so there's no rush. Hyperion holds off charging until peak pricing ends.</p>
+            </div>
+            <div class="story-step" data-step="3">
+                <p class="step-kicker">Overnight</p>
+                <h2>Then charges without a new peak</h2>
+                <p>Hyperion has the carts take turns, keeping the course's total load under the peak it already hits every evening.</p>
+            </div>
+            <div class="story-step" data-step="4">
+                <p class="step-kicker">7:00 am</p>
+                <h2>Every cart is ready by first tee</h2>
+                <p>The carts are full in the morning and your peak hasn't moved. The capacity you didn't use is room for more carts or chargers.</p>
+            </div>
+            <div class="story-step" data-step="5">
+                <p class="step-kicker">Next <span class="badge">In development</span></p>
+                <h2>Carts that give power back</h2>
+                <p>We're working on bidirectional charging (V2G), so carts with charge left over can help power the clubhouse in the evening or during an outage.</p>
+            </div>
+        </div>
+    </section>
 
+    <!-- How it works -->
+    <section id="HowItWorks" class="band band-light">
+        <div class="container">
+            <p class="eyebrow">How it works</p>
+            <h2 class="section-title">Measure first. Then manage.</h2>
+            <div class="steps">
+                <div class="step reveal">
+                    <span class="step-num">1</span>
+                    <h3>Measure</h3>
+                    <p>We meter your cart barn to see how much electrical capacity you're really using, and when.</p>
+                </div>
+                <div class="step reveal">
+                    <span class="step-num">2</span>
+                    <h3>Manage <small>V1G</small></h3>
+                    <p>Hyperion paces and staggers charging across the night so the fleet is full by first tee time, with your total load held under a cap you choose.</p>
+                </div>
+                <div class="step reveal">
+                    <span class="step-num">3</span>
+                    <h3>Give back <small>V2G</small> <span class="badge">In development</span></h3>
+                    <p>Bidirectional charging will let parked carts support your clubhouse or barn when power is expensive or the grid goes down.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- Assessment / pilot -->
+    <section id="Assessment" class="band band-dark assessment">
+        <picture class="band-bg" aria-hidden="true">
+            <source type="image/webp" srcset="{{ '/assets/img/cart-barn-dusk-900.webp' | relative_url }} 900w, {{ '/assets/img/cart-barn-dusk-1536.webp' | relative_url }} 1536w" sizes="100vw">
+            <img src="{{ '/assets/img/cart-barn-dusk-1536.jpg' | relative_url }}" alt="" loading="lazy">
+        </picture>
+        <div class="container split">
+            <div class="split-text">
+                <p class="eyebrow">Free for pilot courses</p>
+                <h2 class="section-title">Find out how much room your electrical service really has</h2>
+                <ol class="offer-steps">
+                    <li><strong>Free bill review.</strong> Send us 12 months of electric bills. We'll tell you whether cart charging is setting your peak and how much headroom your service has.</li>
+                    <li><strong>Two weeks of free metering.</strong> If the numbers look promising, we install a small meter on your cart barn panel for about two weeks, at no cost to you. Nothing changes on your carts or chargers.</li>
+                    <li><strong>Your report.</strong> You get your real charging peak and how many more carts or chargers could fit on your current service with managed charging.</li>
+                </ol>
+                <p class="muted">We're taking on a small number of pilot courses. Pilot partners get first access to Hyperion and help shape the product.</p>
+            </div>
+            <div class="form-container">
+                <form action="https://formspree.io/f/xlddgwrd" method="POST" class="lead-form card-form" data-lead-form="full">
+                    <h3>Request your free assessment</h3>
+                    <input type="text" name="_honeypot" style="display:none" tabindex="-1" autocomplete="off">
+                    <input type="hidden" name="_subject" value="Fleet assessment request">
+                    <input type="hidden" name="interest" value="Fleet assessment - full form">
+                    <div class="form-row">
+                        <label>Name<input type="text" name="name" required></label>
+                        <label>Email<input type="email" name="email" required></label>
+                    </div>
+                    <div class="form-row">
+                        <label>Phone (optional)<input type="tel" name="phone"></label>
+                        <label>Course or company<input type="text" name="organization"></label>
+                    </div>
+                    <div class="form-row">
+                        <label>Number of carts or vehicles<input type="number" name="fleet_size" min="0"></label>
+                        <label>State<input type="text" name="state"></label>
+                    </div>
+                    <fieldset class="checks">
+                        <legend>Any of these sound familiar?</legend>
+                        <label><input type="checkbox" name="adding_carts" value="Yes"> We're adding carts or chargers</label>
+                        <label><input type="checkbox" name="switching_lithium" value="Yes"> We're switching to lithium</label>
+                        <label><input type="checkbox" name="converting_gas" value="Yes"> We're converting gas carts to electric</label>
+                        <label><input type="checkbox" name="upgrade_quote" value="Yes"> We got a quote for an electrical upgrade</label>
+                        <label><input type="checkbox" name="breakers_or_outlets" value="Yes"> Chargers trip breakers or we're out of outlets</label>
+                        <label><input type="checkbox" name="high_demand_charges" value="Yes"> Our demand charges are high</label>
+                    </fieldset>
+                    <label>Anything else we should know?
+                        <textarea name="message" rows="3" placeholder="Planned fleet changes, upgrade quotes, charging problems..."></textarea>
+                    </label>
+                    <button type="submit" class="submit-btn">Request my free assessment</button>
+                    <p class="form-note">We'll only use this to follow up with you. See our <a href="javascript:void(0);" class="privacy-link">Privacy Policy</a>.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="FAQ" class="band band-light">
+        <div class="container narrow">
+            <p class="eyebrow">FAQ</p>
+            <h2 class="section-title">Common questions</h2>
+            <div class="faq">
+                <details>
+                    <summary>Does the assessment change anything on my carts or chargers?</summary>
+                    <p>No. The bill review is just paperwork, and the meter only measures how much power your cart barn uses and when. Your carts and chargers keep working exactly as they do today.</p>
+                </details>
+                <details>
+                    <summary>What does it cost?</summary>
+                    <p>The bill review, the metering, and the report are free. If managed charging looks like a fit for your course, we'll talk through pilot terms with you before anything else happens.</p>
+                </details>
+                <details>
+                    <summary>What do you need from us?</summary>
+                    <p>A short call, 12 months of electric bills, and access to your cart barn panel for the meter install. We schedule the install around your operations.</p>
+                </details>
+                <details>
+                    <summary>Is managed charging allowed by electrical code?</summary>
+                    <p>The National Electrical Code includes provisions for energy management systems that cap total load. Approval is up to your local inspector, and we work through that with you before anything is installed.</p>
+                </details>
+                <details>
+                    <summary>Will it work with our carts?</summary>
+                    <p>The metering works with any fleet. Whether managed charging works with your chargers is one of the things the assessment checks.</p>
+                </details>
+                <details>
+                    <summary>Who is Hyperion?</summary>
+                    <p>Hyperion is an early-stage company founded by Matt Ashcroft, who holds a PhD in sustainable engineering focused on energy systems. We're working closely with a small number of pilot courses to build managed and bidirectional charging for cart fleets.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder -->
+    <section id="Team" class="band band-tint">
+        <div class="container founder reveal">
+            <img src="{{ '/Matt Headshot.jpg' | relative_url }}" alt="Matt Ashcroft, founder and CEO of Hyperion" loading="lazy">
+            <div>
+                <p class="eyebrow">Meet the founder</p>
+                <h2 class="section-title">Matt Ashcroft, CEO</h2>
+                <p>Matt has an MS and PhD in sustainable engineering, with a concentration in energy systems. He started Hyperion to make as much impact on the energy transition as possible, beginning with the batteries golf courses already own.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other audiences -->
+    <section id="Fleets" class="band band-light">
+        <div class="container cards-2">
+            <div class="card reveal">
+                <p class="eyebrow">Other fleets</p>
+                <h3>Running forklifts or another electric fleet?</h3>
+                <p>The same problem shows up anywhere a fleet charges on a fixed schedule: warehouse forklifts, utility vehicles, and resort or campus carts. If you're electrifying a fleet and your electrical service is the bottleneck, we'd like to hear from you.</p>
+                <a href="#Assessment" class="text-link">Tell us about your fleet &rarr;</a>
+            </div>
+            <div id="Homeowners" class="card reveal">
+                <p class="eyebrow">Homeowners</p>
+                <h3>Own a golf cart at home?</h3>
+                <p>We're also exploring how the battery in a personal golf cart could back up your home during an outage.</p>
+                <a href="{{ '/homeowners/' | relative_url }}" class="text-link">Learn more for homeowners &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="Blog" class="band band-tint">
+        <div class="container">
+            <p class="eyebrow">From the blog</p>
+            <div class="posts">
+              {% for post in site.posts limit:3 %}
+                <article class="post">
+                  <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+                  <p class="date">{{ post.date | date: "%B %d, %Y" }}</p>
+                  <p>{{ post.excerpt | strip_html | truncatewords: 40 }}</p>
+                  <a class="text-link" href="{{ post.url | relative_url }}">Read more &rarr;</a>
+                </article>
+              {% endfor %}
+            </div>
+        </div>
+    </section>
+
+    <a href="#Assessment" class="sticky-cta">Get my free assessment</a>
