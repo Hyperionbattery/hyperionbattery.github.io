@@ -4,4 +4,7 @@ markdown: kramdown
 kramdown:
   input: GFM
 theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-redirect-from
 permalink: /blog/:year/:month/:day/:title/
