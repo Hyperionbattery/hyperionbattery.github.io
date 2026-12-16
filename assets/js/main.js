@@ -223,7 +223,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const N = Math.round((T1 - T0) / DT);
     const PLUG = Math.round(-T0 / DT);              // index of 6 pm
     const OFFPEAK = Math.round((3 - T0) / DT);      // index of 9 pm, when peak pricing ends
-    const PEAK = 3.2, CAP = 3.05, CHARGER = 0.4, RATE = 0.25;
+    const PEAK = 3.0, CAP = 2.9, CHARGER = 0.4, RATE = 0.25;
     const START = [0.2, 0.3, 0.15, 0.25, 0.35, 0.2, 0.1, 0.3, 0.22, 0.18];
     const tAt = (i) => T0 + i * DT;
 
