@@ -67,6 +67,7 @@ p + p { margin-top: 1em; }
     color: var(--amber-dark);
 }
 .muted { color: var(--ink-soft); }
+.nowrap { white-space: nowrap; }
 
 /* Buttons and links */
 .cta-button, .submit-btn {
@@ -396,6 +397,18 @@ body.home .navbar:not(.scrolled) { background: transparent; border-color: transp
 .step p { color: var(--ink-soft); }
 
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
+.split-center { align-items: center; }
+.split-reverse > .split-text { order: 2; }
+.split-text > p.muted { font-size: 1.05rem; }
+.split-text .section-title { margin-bottom: 1.2rem; }
+.steps-note { margin-top: 1.75rem; font-size: 0.95rem; }
+
+/* Homeowners */
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-top: 2rem; }
+.hero .text-link { color: #fff; }
+.hero .text-link:hover { color: var(--amber); }
+.badge-dark { margin-left: 0.5em; background: rgba(242, 179, 42, 0.2); color: var(--amber); }
+.homeowners .hero-bg img { object-position: 65% 50%; }
 .offer-steps { list-style: none; counter-reset: offer; margin-bottom: 1.5rem; }
 .offer-steps li { counter-increment: offer; position: relative; padding-left: 3rem; margin-bottom: 1.4rem; color: rgba(255, 255, 255, 0.82); }
 .offer-steps li strong { color: #fff; display: block; font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 0.15rem; }
@@ -614,6 +627,7 @@ body.home .navbar:not(.scrolled) { background: transparent; border-color: transp
     body.home .navbar.menu-open { background: var(--navy-900); }
 
     .steps, .cards-2, .split { grid-template-columns: 1fr; }
+    .split-reverse > .split-text { order: 0; }
 
     /* Story: graphic pinned on top, steps scroll underneath */
     .story { display: block; padding: 0; }
