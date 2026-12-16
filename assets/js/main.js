@@ -46,7 +46,13 @@ document.addEventListener("DOMContentLoaded", function () {
             if (event.target === modal) closeModal();
         });
         document.addEventListener("keydown", (event) => {
+            if (modal.style.display !== "flex") return;
             if (event.key === "Escape") closeModal();
+            if (event.key === "Tab") {
+                // The close button is the dialog's only control, so keep focus on it
+                event.preventDefault();
+                (closeBtn || modal.querySelector(".modal-content")).focus();
+            }
         });
     }
 
