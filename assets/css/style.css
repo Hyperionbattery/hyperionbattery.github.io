@@ -305,9 +305,9 @@ body.home .navbar:not(.scrolled) { background: transparent; border-color: transp
 .bay.give .led { fill: var(--amber); filter: drop-shadow(0 0 4px var(--amber)); }
 .bay.give .batt-fill { fill: var(--amber); }
 
-.story[data-step="4"] .v2g-line { opacity: 1; animation: flow 0.8s linear infinite; }
-.story[data-step="4"] .club-win { fill: #ffd98a; }
-.story[data-step="4"] .scene .moon { opacity: 0.4; }
+.story[data-step="5"] .v2g-line { opacity: 1; animation: flow 0.8s linear infinite; }
+.story[data-step="5"] .club-win { fill: #ffd98a; }
+.story[data-step="5"] .scene .moon { opacity: 0.4; }
 @keyframes flow { to { stroke-dashoffset: -12; } }
 
 .scene .chart-bg { fill: #0d2135; stroke: rgba(255, 255, 255, 0.06); }
@@ -318,7 +318,11 @@ body.home .navbar:not(.scrolled) { background: transparent; border-color: transp
 .scene .chart-tick { fill: rgba(255, 255, 255, 0.55); font: 500 12px var(--font-body); }
 .scene .cursor { stroke: rgba(255, 255, 255, 0.35); stroke-width: 1; opacity: 0; }
 .scene .unmanaged-line { fill: none; stroke: var(--red); stroke-width: 3; stroke-linejoin: round; }
-.scene .unmanaged-area { fill: rgba(240, 82, 77, 0.16); }
+.scene .unmanaged-area { fill: rgba(240, 82, 77, 0.22); }
+.scene .base-area { fill: #3a5878; stroke: #8fb0d3; stroke-width: 1.5; stroke-linejoin: round; }
+.scene .price-band { fill: rgba(242, 179, 42, 0.09); }
+.scene .price-label { fill: rgba(242, 179, 42, 0.85); font: 600 11px var(--font-body); }
+.scene .v2g-chart-line { fill: none; stroke: var(--amber); stroke-width: 2.5; stroke-dasharray: 2 5; stroke-linecap: round; }
 .scene .managed-line { fill: none; stroke: var(--green); stroke-width: 3; stroke-linejoin: round; }
 .scene .managed-area { fill: rgba(59, 214, 127, 0.16); }
 .story.ghost-unmanaged .unmanaged-line { opacity: 0.35; }
@@ -348,6 +352,7 @@ body.home .navbar:not(.scrolled) { background: transparent; border-color: transp
 .key { display: inline-block; width: 14px; height: 3px; border-radius: 2px; margin-left: 0.5rem; }
 .key-unmanaged { background: var(--red); }
 .key-managed { background: var(--green); }
+.key-base { background: #8fb0d3; }
 
 /* ==========================================================================
    Bands / sections

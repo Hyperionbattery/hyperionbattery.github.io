@@ -99,17 +99,22 @@ description: Managed charging for golf course cart fleets. Add carts and charger
                     <!-- chart -->
                     <g class="chart">
                         <rect x="14" y="284" width="692" height="262" rx="14" class="chart-bg"/>
-                        <text x="34" y="314" class="chart-title">Charging load in the barn</text>
+                        <text x="34" y="314" class="chart-title">Whole-course electric load</text>
+                        <rect class="price-band" x="70" y="324" width="203" height="176"/>
+                        <text x="78" y="338" class="price-label">Peak price hours (example)</text>
                         <line x1="70" y1="500" x2="680" y2="500" class="chart-axis"/>
                         <path class="unmanaged-area" d=""/>
-                        <path class="unmanaged-line" d=""/>
                         <path class="managed-area" d=""/>
+                        <path class="base-area" d=""/>
+                        <path class="unmanaged-line" d=""/>
                         <path class="managed-line" d=""/>
-                        <line x1="70" y1="404" x2="680" y2="404" class="chart-limit"/>
-                        <text x="676" y="396" text-anchor="end" class="chart-limit-label">Service limit</text>
-                        <line class="cursor" x1="70" y1="330" x2="70" y2="500"/>
+                        <path class="v2g-chart-line" d=""/>
+                        <line x1="70" y1="429.6" x2="680" y2="429.6" class="chart-limit"/>
+                        <text x="676" y="421" text-anchor="end" class="chart-limit-label">Usual course peak</text>
+                        <line class="cursor" x1="70" y1="324" x2="70" y2="500"/>
                         <text x="70" y="524" text-anchor="start" class="chart-tick">4 pm</text>
                         <text x="151" y="524" text-anchor="middle" class="chart-tick">6 pm</text>
+                        <text x="273" y="524" text-anchor="middle" class="chart-tick">9 pm</text>
                         <text x="395" y="524" text-anchor="middle" class="chart-tick">Midnight</text>
                         <text x="680" y="524" text-anchor="end" class="chart-tick">7 am, first tee</text>
                     </g>
@@ -117,7 +122,7 @@ description: Managed charging for golf course cart fleets. Add carts and charger
                 <figcaption class="scene-hud">
                     <span class="hud-clock">6:00 PM</span>
                     <span class="hud-status">Fleet heading in</span>
-                    <span class="hud-legend"><i class="key key-unmanaged"></i>All at once <i class="key key-managed"></i>With Hyperion</span>
+                    <span class="hud-legend"><i class="key key-base"></i>Clubhouse <i class="key key-unmanaged"></i>All at once <i class="key key-managed"></i>With Hyperion</span>
                 </figcaption>
             </figure>
             <p class="scene-note">Illustration only, not measured data.</p>
@@ -126,29 +131,34 @@ description: Managed charging for golf course cart fleets. Add carts and charger
         <div class="story-steps">
             <div class="story-step" data-step="0">
                 <p class="step-kicker">4 to 6 pm</p>
-                <h2>The fleet comes home</h2>
-                <p>At the end of the day, every cart goes back to the barn at about the same time, most of them low on charge.</p>
+                <h2>The fleet comes home at the most expensive time of day</h2>
+                <p>The clubhouse is busy, and on many time-of-use rates power costs the most in the late afternoon and evening. That's exactly when the carts come back to the barn, most of them low on charge.</p>
             </div>
             <div class="story-step" data-step="1">
                 <p class="step-kicker">The problem</p>
-                <h2>When every cart plugs in at once, your electrical service feels it</h2>
-                <p>Every charger pulling at once creates one big peak, and your panel and service have to be sized for that peak. Growing the fleet, converting gas carts, or upgrading to lithium chargers can push you past what your service can carry.</p>
-                <p>The usual fix is an electrical upgrade: new equipment, permits, and a long wait for the utility. And if cart charging sets your monthly demand peak, you pay for it on every electric bill too.</p>
+                <h2>Plugging in at once sets a new peak for the whole course</h2>
+                <p>Every charger pulls at once, on top of the clubhouse's evening load. That one spike can set your demand charge for the whole month, it lands in the most expensive hours, and it's the number your panel and service have to be sized for.</p>
+                <p>Add carts or switch to lithium and the spike grows, until the fix is an electrical upgrade: new equipment, permits, and a long wait for the utility.</p>
             </div>
             <div class="story-step" data-step="2">
                 <p class="step-kicker">Managed charging</p>
-                <h2>Hyperion has the carts take turns</h2>
-                <p>Carts sit parked for hours every night. They don't all need to charge at the same moment. Hyperion queues your chargers so the barn's total load stays under a cap that fits your service. Same energy, spread across the night.</p>
+                <h2>Hyperion waits out the expensive hours</h2>
+                <p>Carts sit parked all night, so they don't need to charge the moment they're plugged in. Hyperion holds charging until peak pricing ends.</p>
             </div>
             <div class="story-step" data-step="3">
-                <p class="step-kicker">7:00 am</p>
-                <h2>Every cart is full by the first tee time</h2>
-                <p>Your carts start the day charged, and the room left under your service limit is room for more carts or chargers, without a new panel or transformer.</p>
+                <p class="step-kicker">Overnight</p>
+                <h2>Then it charges under the peak your course already has</h2>
+                <p>Hyperion has the carts take turns so the course's total load never climbs above the peak the clubhouse already sets. Same energy, at cheaper hours, and no new peak on your bill.</p>
             </div>
             <div class="story-step" data-step="4">
+                <p class="step-kicker">7:00 am</p>
+                <h2>Every cart is full by the first tee time</h2>
+                <p>Your carts start the day charged. The headroom left on your electrical service is room for more carts or chargers, without a new panel or transformer.</p>
+            </div>
+            <div class="story-step" data-step="5">
                 <p class="step-kicker">Next <span class="badge">In development</span></p>
                 <h2>Then the carts give back</h2>
-                <p>Your carts are big batteries that sit parked most of the night. Bidirectional charging (V2G) will let them support your clubhouse or barn when power is expensive or the grid goes down.</p>
+                <p>Bidirectional charging (V2G) will let carts with charge to spare support the clubhouse during the expensive evening hours, trimming the course's peak, or keep the lights on when the grid goes down.</p>
             </div>
         </div>
     </section>
