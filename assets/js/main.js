@@ -26,22 +26,27 @@ document.addEventListener("DOMContentLoaded", function () {
     // Privacy policy modal
     const modal = document.getElementById("privacyModal");
     if (modal) {
+        let opener = null;
+        const closeBtn = modal.querySelector(".close-btn");
+        const closeModal = () => {
+            if (modal.style.display !== "flex") return;
+            modal.style.display = "none";
+            if (opener) opener.focus();
+        };
         document.querySelectorAll(".privacy-link").forEach((link) => {
             link.addEventListener("click", (event) => {
                 event.preventDefault();
+                opener = link;
                 modal.style.display = "flex";
+                (closeBtn || modal.querySelector(".modal-content")).focus();
             });
         });
-        const closeBtn = modal.querySelector(".close-btn");
-        if (closeBtn) {
-            closeBtn.addEventListener("click", () => {
-                modal.style.display = "none";
-            });
-        }
+        if (closeBtn) closeBtn.addEventListener("click", closeModal);
         window.addEventListener("click", (event) => {
-            if (event.target === modal) {
-                modal.style.display = "none";
-            }
+            if (event.target === modal) closeModal();
+        });
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") closeModal();
         });
     }
 
