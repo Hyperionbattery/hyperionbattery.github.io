@@ -167,10 +167,15 @@ document.addEventListener("DOMContentLoaded", function () {
                 const thanks = document.createElement("div");
                 thanks.className = "form-thanks";
                 thanks.setAttribute("role", "status");
-                thanks.innerHTML = form.dataset.leadForm === "homeowner"
-                    ? "<h3>You're on the list.</h3><p>We'll email you when we're ready for early testers.</p>"
-                    : "<h3>Thanks, we got it.</h3><p>Matt will email you within two business days to set up a short call and your free bill review.</p>";
+                thanks.setAttribute("tabindex", "-1");
                 form.replaceWith(thanks);
+                // Fill the live region after it is in the DOM so screen readers announce it
+                window.setTimeout(() => {
+                    thanks.innerHTML = form.dataset.leadForm === "homeowner"
+                        ? "<h3>You're on the list.</h3><p>We'll email you when we're ready for early testers.</p>"
+                        : "<h3>Thanks, we got it.</h3><p>Matt will email you within two business days to set up a short call and your free bill review.</p>";
+                    thanks.focus();
+                }, 100);
             } catch (err) {
                 if (button) { button.disabled = false; button.textContent = label; }
                 let note = form.querySelector(".form-error");
