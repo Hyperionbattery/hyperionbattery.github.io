@@ -1,12 +1,16 @@
-<div class="site-footer">
-    <p>&copy; {{ 'now' | date: "%Y" }} Hyperion. Managed charging for golf course and commercial fleets.</p>
-    <p>
-        <a href="{{ '/#Assessment' | relative_url }}">Free fleet assessment</a> &middot;
-        <a href="{{ '/homeowners/' | relative_url }}">For homeowners</a> &middot;
-        <a href="{{ '/blog/' | relative_url }}">Blog</a> &middot;
-        <a href="javascript:void(0);" class="privacy-link">Privacy Policy</a>
-    </p>
-</div>
+<footer class="site-footer">
+    <div class="footer-inner">
+        <img class="footer-logo" src="{{ '/assets/img/hyperion-logo.png' | relative_url }}" alt="Hyperion">
+        <p class="footer-tag">Managed charging for golf course and commercial fleets.</p>
+        <nav class="footer-links">
+            <a href="{{ '/#Assessment' | relative_url }}">Free fleet assessment</a>
+            <a href="{{ '/homeowners/' | relative_url }}">For homeowners</a>
+            <a href="{{ '/blog/' | relative_url }}">Blog</a>
+            <a href="javascript:void(0);" class="privacy-link">Privacy policy</a>
+        </nav>
+        <p class="footer-copy">&copy; {{ 'now' | date: "%Y" }} Hyperion</p>
+    </div>
+</footer>
 
 <!-- Privacy Policy Modal -->
 <div id="privacyModal" class="modal">
